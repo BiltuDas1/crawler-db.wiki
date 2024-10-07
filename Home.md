@@ -11,3 +11,4 @@ Parameters:
 Returns:
 
 - `ip_address` - IP Address of the node where the data is located or should be located for efficient query
+- `port` - Port number of the database node
