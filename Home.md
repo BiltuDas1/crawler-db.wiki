@@ -16,7 +16,8 @@ The db.txt file contains would looks like this:
 121.0.0.10:21
 ```
 
-In each line there should be the IP address of the database with their respective Port number seperated with colon (:)
+In each line there should be the IP address of the database with their respective Port number seperated with colon (:)  
+`Note: While saving db.txt file, Make sure that the End of Line Sequence is set to LF not in CRLF, Especially in Windows Operating System`
 
 ## API Usage
 
